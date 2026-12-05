@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import React from 'react';
-import NebulaLogo from '@/icons/NebulaLogo';
+import NebulaLogo from '@nebula-library/components/logos/NebulaLogo';
 
 export default function CTA() {
   return (

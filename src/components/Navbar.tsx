@@ -11,6 +11,14 @@ import type { StaticImageData } from 'next/image';
 import Image from 'next/image';
 import Link from 'next/link';
 import React, { Fragment, useCallback, useEffect, useRef, useState } from 'react';
+import ApiLogoStandalone from '@nebula-library/components/logos/ApiLogo';
+import ClubsLogoStandalone from '@nebula-library/components/logos/ClubsLogo';
+import NebulaLogo from '@nebula-library/components/logos/NebulaLogo';
+import NotebookLogoStandalone from '@nebula-library/components/logos/NotebookLogo';
+import PlannerLogoStandalone from '@nebula-library/components/logos/PlannerLogo';
+import RoomsLogoStandalone from '@nebula-library/components/logos/RoomsLogo';
+import SkedgeLogoStandalone from '@nebula-library/components/logos/SkedgeLogo';
+import TrendsLogoStandalone from '@nebula-library/components/logos/TrendsLogo';
 import Arrow from '@/../public/icons/arrow-white.svg';
 import FilledChevronUpRoyal from '@/../public/icons/filled-chevron-up-royal.svg';
 import FilledChevronUpWhite from '@/../public/icons/filled-chevron-up-white.svg';
@@ -20,14 +28,6 @@ import HamburgerWhite from '@/../public/icons/menu-white.svg';
 import Star from '@/../public/icons/star.svg';
 import UserGroup from '@/../public/icons/user-group.svg';
 import X from '@/../public/icons/x.svg';
-import ApiLogoStandalone from '@/icons/ApiLogo';
-import ClubsLogoStandalone from '@/icons/ClubsLogo';
-import NebulaLogo from '@/icons/NebulaLogo';
-import NotebookLogoStandalone from '@/icons/NotebookLogo';
-import PlannerLogoStandalone from '@/icons/PlannerLogo';
-import RoomsLogoStandalone from '@/icons/RoomsLogo';
-import SkedgeLogoStandalone from '@/icons/SkedgeLogo';
-import TrendsLogoStandalone from '@/icons/TrendsLogo';
 
 type Item = { name: string } & (
   | {

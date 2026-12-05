@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import React from 'react';
+import SkedgeLogoStandalone from '@nebula-library/components/logos/SkedgeLogo';
 import Chrome from '@/../public/projects/skedge/chrome.png';
 import Cover from '@/../public/projects/skedge/cover.png';
 import Firefox from '@/../public/projects/skedge/firefox.png';
@@ -9,7 +10,6 @@ import aggregate from '@/../public/projects/skedge/icons8-aggregate-100.png';
 import calendar from '@/../public/projects/skedge/icons8-calendar-100.png';
 import input from '@/../public/projects/skedge/icons8-input-100.png';
 import Project from '@/components/Project';
-import SkedgeLogoStandalone from '@/icons/SkedgeLogo';
 
 export const metadata: Metadata = {
   title: 'Skedge',

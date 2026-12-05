@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
 import React from 'react';
+import ClubsLogoStandalone from '@nebula-library/components/logos/ClubsLogo';
 import Cover from '@/../public/projects/clubs/cover.png';
 import calendar from '@/../public/projects/clubs/icons8-calendar-100.png';
 import community from '@/../public/projects/clubs/icons8-community-100.png';
 import search from '@/../public/projects/clubs/icons8-search-100.png';
 import Project from '@/components/Project';
-import ClubsLogoStandalone from '@/icons/ClubsLogo';
 
 export const metadata: Metadata = {
   title: 'Clubs',
