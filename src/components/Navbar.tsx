@@ -1,5 +1,16 @@
 'use client';
 
+import {
+  Disclosure,
+  DisclosureButton,
+  DisclosurePanel,
+  Transition,
+  TransitionRootProps,
+} from '@headlessui/react';
+import type { StaticImageData } from 'next/image';
+import Image from 'next/image';
+import Link from 'next/link';
+import React, { Fragment, useCallback, useEffect, useRef, useState } from 'react';
 import Arrow from '@/../public/icons/arrow-white.svg';
 import FilledChevronUpRoyal from '@/../public/icons/filled-chevron-up-royal.svg';
 import FilledChevronUpWhite from '@/../public/icons/filled-chevron-up-white.svg';
@@ -17,17 +28,6 @@ import PlannerLogoStandalone from '@/icons/PlannerLogo';
 import RoomsLogoStandalone from '@/icons/RoomsLogo';
 import SkedgeLogoStandalone from '@/icons/SkedgeLogo';
 import TrendsLogoStandalone from '@/icons/TrendsLogo';
-import {
-  Disclosure,
-  DisclosureButton,
-  DisclosurePanel,
-  Transition,
-  TransitionRootProps,
-} from '@headlessui/react';
-import type { StaticImageData } from 'next/image';
-import Image from 'next/image';
-import Link from 'next/link';
-import React, { Fragment, useCallback, useEffect, useRef, useState } from 'react';
 
 type Item = { name: string } & (
   | {

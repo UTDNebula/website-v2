@@ -1,11 +1,11 @@
-import DonateForm from '@/../public/support/donate-form.png';
-import CopyInput from '@/app/resources/calendar/CopyInput';
-import Footer from '@/components/Footer';
-import Header from '@/components/Header';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import React from 'react';
+import DonateForm from '@/../public/support/donate-form.png';
+import CopyInput from '@/app/resources/calendar/CopyInput';
+import Footer from '@/components/Footer';
+import Header from '@/components/Header';
 
 export const metadata: Metadata = {
   title: 'Support',

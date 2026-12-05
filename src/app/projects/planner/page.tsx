@@ -1,11 +1,11 @@
+import type { Metadata } from 'next';
+import React from 'react';
 import Cover from '@/../public/projects/planner/cover.png';
 import browser from '@/../public/projects/planner/icons8-browser-100.png';
 import stopwatch from '@/../public/projects/planner/icons8-stopwatch-100.png';
 import sword from '@/../public/projects/planner/icons8-sword-100.png';
 import Project from '@/components/Project';
 import PlannerLogoStandalone from '@/icons/PlannerLogo';
-import type { Metadata } from 'next';
-import React from 'react';
 
 export const metadata: Metadata = {
   title: 'Planner',

@@ -1,3 +1,7 @@
+import type { Metadata } from 'next';
+import Image from 'next/image';
+import Link from 'next/link';
+import React from 'react';
 import Arrow from '@/../public/icons/arrow-black.svg';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
@@ -8,10 +12,6 @@ import PlannerLogoStandalone from '@/icons/PlannerLogo';
 import RoomsLogoStandalone from '@/icons/RoomsLogo';
 import SkedgeLogoStandalone from '@/icons/SkedgeLogo';
 import TrendsLogoStandalone from '@/icons/TrendsLogo';
-import type { Metadata } from 'next';
-import Image from 'next/image';
-import Link from 'next/link';
-import React from 'react';
 
 export const metadata: Metadata = {
   title: 'Projects',
