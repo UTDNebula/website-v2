@@ -1,11 +1,11 @@
+import type { Metadata } from 'next';
+import React from 'react';
+import RoomsLogoStandalone from '@nebula-library/components/logos/RoomsLogo';
 import Cover from '@/../public/projects/rooms/cover.png';
 import filter from '@/../public/projects/rooms/icons8-filter-100.png';
 import input from '@/../public/projects/rooms/icons8-input-100.png';
 import update from '@/../public/projects/rooms/icons8-update-64.png';
 import Project from '@/components/Project';
-import RoomsLogoStandalone from '@/icons/RoomsLogo';
-import type { Metadata } from 'next';
-import React from 'react';
 
 export const metadata: Metadata = {
   title: 'Rooms',

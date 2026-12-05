@@ -1,17 +1,17 @@
-import Arrow from '@/../public/icons/arrow-black.svg';
-import Footer from '@/components/Footer';
-import Header from '@/components/Header';
-import ApiLogoStandalone from '@/icons/ApiLogo';
-import ClubsLogoStandalone from '@/icons/ClubsLogo';
-import NotebookLogoStandalone from '@/icons/NotebookLogo';
-import PlannerLogoStandalone from '@/icons/PlannerLogo';
-import RoomsLogoStandalone from '@/icons/RoomsLogo';
-import SkedgeLogoStandalone from '@/icons/SkedgeLogo';
-import TrendsLogoStandalone from '@/icons/TrendsLogo';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import React from 'react';
+import ApiLogoStandalone from '@nebula-library/components/logos/ApiLogo';
+import ClubsLogoStandalone from '@nebula-library/components/logos/ClubsLogo';
+import NotebookLogoStandalone from '@nebula-library/components/logos/NotebookLogo';
+import PlannerLogoStandalone from '@nebula-library/components/logos/PlannerLogo';
+import RoomsLogoStandalone from '@nebula-library/components/logos/RoomsLogo';
+import SkedgeLogoStandalone from '@nebula-library/components/logos/SkedgeLogo';
+import TrendsLogoStandalone from '@nebula-library/components/logos/TrendsLogo';
+import Arrow from '@/../public/icons/arrow-black.svg';
+import Footer from '@/components/Footer';
+import Header from '@/components/Header';
 
 export const metadata: Metadata = {
   title: 'Projects',

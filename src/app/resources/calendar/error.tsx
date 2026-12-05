@@ -1,9 +1,9 @@
 'use client';
 
-import Header from '@/components/Header';
-import { viewCalendarLink } from '@/data/calendarId';
 import Link from 'next/link';
 import React from 'react';
+import Header from '@/components/Header';
+import { viewCalendarLink } from '@/data/calendarId';
 
 export default function Error() {
   const buttonLinkClasses =

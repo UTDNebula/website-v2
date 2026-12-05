@@ -1,11 +1,11 @@
-import Gradient from '@/../public/images/gradient.png';
-import Contributors from '@/components/Contributors';
-import Footer from '@/components/Footer';
-import Navbar from '@/components/Navbar';
 import Image from 'next/image';
 import type { StaticImageData } from 'next/image';
 import Link from 'next/link';
 import React from 'react';
+import Gradient from '@/../public/images/gradient.png';
+import Contributors from '@/components/Contributors';
+import Footer from '@/components/Footer';
+import Navbar from '@/components/Navbar';
 
 interface ImageWithAlt {
   src: StaticImageData;
