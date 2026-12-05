@@ -1,7 +1,7 @@
 packages:
-  - "."
-  - "src/nebula-library"
+  - '.'
+  - 'src/nebula-library'
 allowBuilds:
-  "@parcel/watcher": true
+  '@parcel/watcher': true
   '@sentry/cli': true
   sharp: true
