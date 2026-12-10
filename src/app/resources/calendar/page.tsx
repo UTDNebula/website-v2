@@ -1,8 +1,3 @@
-import ArrowBlack from '@/../public/icons/filled-chevron-up-black.svg';
-import ArrowWhite from '@/../public/icons/filled-chevron-up-white.svg';
-import Footer from '@/components/Footer';
-import Header from '@/components/Header';
-import fetchCalendar from '@/lib/fetchCalendar';
 import { TZDateMini } from '@date-fns/tz';
 import { ics } from 'calendar-link';
 import { format } from 'date-fns';
@@ -10,6 +5,11 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import React from 'react';
+import ArrowBlack from '@/../public/icons/filled-chevron-up-black.svg';
+import ArrowWhite from '@/../public/icons/filled-chevron-up-white.svg';
+import Footer from '@/components/Footer';
+import Header from '@/components/Header';
+import fetchCalendar from '@/lib/fetchCalendar';
 import CopyInput from './CopyInput';
 import Error from './error';
 

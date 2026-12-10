@@ -21,6 +21,7 @@
     "calendar-link": "^2.11.3",
     "date-fns": "^4.4.0",
     "google-auth-library": "^10.7.0",
+    "nebula-library": "file:src/nebula-library",
     "next": "^16.2.9",
     "next-sitemap": "^4.2.3",
     "react": "^19.2.7",

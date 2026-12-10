@@ -1,11 +1,11 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import React from 'react';
+import ApiLogoStandalone from '@nebula-library/components/logos/ApiLogo';
 import crowd from '@/../public/projects/api/icons8-crowd-100.png';
 import expand from '@/../public/projects/api/icons8-expand-100.png';
 import support from '@/../public/projects/api/icons8-support-100.png';
 import Project from '@/components/Project';
-import ApiLogoStandalone from '@/icons/ApiLogo';
-import type { Metadata } from 'next';
-import Link from 'next/link';
-import React from 'react';
 
 export const metadata: Metadata = {
   title: 'API & Platform',
